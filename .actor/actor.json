@@ -1,0 +1,9 @@
+{
+    "actorSpecification": 1,
+    "name": "pdf-parser-api",
+    "title": "PDF Parser API",
+    "description": "Instant API that parses any PDF from a URL — extracts full text, page count, metadata (title, author, dates), and PDF version. Returns structured JSON. Perfect for document processing pipelines and AI agents.",
+    "version": "1.0",
+    "dockerfile": "../Dockerfile",
+    "input": "./input_schema.json"
+}

@@ -1,0 +1,16 @@
+{
+    "title": "PDF Parser API Input",
+    "description": "Parse a PDF from a URL and extract text, metadata, and page count.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "url": {
+            "title": "PDF URL",
+            "type": "string",
+            "description": "Direct URL to a PDF file to parse.",
+            "editor": "textfield",
+            "prefill": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+        }
+    },
+    "required": ["url"]
+}
