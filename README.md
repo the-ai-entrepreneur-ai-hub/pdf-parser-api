@@ -223,4 +223,4 @@ The API extracts seven metadata fields when available: **title**, **author**, **
 
 ---
 
-Built by [George The Developer](https://apify.com/george.the.developer) on Apify.
+Built by [George The Developer](https://apify.com/george.the.developer?fpr=bbquoh) on Apify.
