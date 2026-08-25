@@ -2,7 +2,7 @@
 
 A fast, reliable **PDF parser API** that extracts text content, metadata, page count, and word count from any publicly accessible PDF file. Simply provide a PDF URL and get back structured JSON with the full text and document properties -- perfect for **RAG pipelines**, document processing, and AI training data preparation.
 
-Built as an always-on Standby API on [Apify](https://apify.com), it responds instantly with no cold starts, no queues, and no SDK required.
+Built as an always-on Standby API on [Apify](https://apify.com?fpr=bbquoh), it responds instantly with no cold starts, no queues, and no SDK required.
 
 ## Key Features
 
